@@ -1,3 +1,5 @@
+
+***
 # Bike Sharing Projekt
 ## Analýza reálných dat firmy Just Eat Cycles
 
@@ -12,3 +14,4 @@ zodpovědět na otázky:
 
 
 "okometricky" neaktivni budou mit relativne malo vypujcek, pripadne dlouhe casy mezi vypujckami, jinak receno budou lezet spis vys od osy x a dosti blizko k ose y
+***
