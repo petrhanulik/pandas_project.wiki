@@ -11,6 +11,8 @@ zodpovědět na otázky:
 * jak počasí ovlivňuje poptávku
 * jaký je průběh poptávky o víkendu vs. pracovní den
 
+## Identifikace aktivních a neaktivních stanic
 
+![](https://github.com/petrhanulik/pandas_project/blob/pracovni/aktivni_neaktivni.JPG)
 
 
